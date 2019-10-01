@@ -1,8 +1,5 @@
 <html>
 <head>
-<title>
-   School Project
-</title>
 </head>
 <body>
 	<h1>Welcome to my Wikipedia<h1>
